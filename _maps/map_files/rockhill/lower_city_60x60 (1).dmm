@@ -1,0 +1,5136 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/turf/open/water/swamp/deep,
+/area/rogue/outdoors/bograt/sunken)
+"ab" = (
+/turf/open/water/swamp,
+/area/rogue/outdoors/bograt/sunken)
+"ac" = (
+/obj/structure/flora/roguegrass/water/reeds,
+/turf/open/water/swamp,
+/area/rogue/outdoors/bograt/sunken)
+"ad" = (
+/turf/open/floor/rogue/grass/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"ae" = (
+/turf/open/floor/rogue/dirt/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"af" = (
+/turf/open/floor/rogue/cobble/mossy,
+/area/rogue/outdoors/town/rockhill)
+"ag" = (
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"ah" = (
+/obj/machinery/light/rogue/lanternpost,
+/turf/open/floor/rogue/grass/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"ai" = (
+/obj/structure/flora/roguegrass/bush,
+/turf/open/floor/rogue/grass/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"aj" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/physician)
+"ak" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/physician)
+"al" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/physician)
+"am" = (
+/obj/structure/roguewindow/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/directional/blue{
+	dir = 8
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"an" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/reagent_containers/glass/bottle/rogue,
+/obj/item/paper/scroll{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"ao" = (
+/obj/structure/table/wood/poor,
+/obj/item/natural/bundle/cloth/bandage,
+/obj/item/reagent_containers/glass/bottle/rogue,
+/obj/item/reagent_containers/glass/cup/claycup{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/spoon/iron{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"ap" = (
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"aq" = (
+/obj/machinery/light/rogue/candle/floorcandle,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"ar" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town)
+"as" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town)
+"at" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"au" = (
+/obj/structure/closet/crate/drawer/drawer1,
+/obj/item/reagent_containers/glass/bottle/clayfancyvase{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/paper/scroll{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/physician)
+"av" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/obj/structure/curtain/directional/blue{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"aw" = (
+/obj/structure/table/wood/poor,
+/obj/item/paper,
+/obj/item/book/rogue/law{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/machinery/light/rogue/candle/floorcandle{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"ax" = (
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"ay" = (
+/obj/structure/chair/smallbench,
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"az" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"aA" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town)
+"aB" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town/physician)
+"aC" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"aD" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"aE" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"aF" = (
+/obj/item/reagent_containers/glass/bucket,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"aG" = (
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"aH" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"aI" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/natural/cloth{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/bottle/rogue{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/physician)
+"aJ" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/rope/chain{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town)
+"aK" = (
+/obj/structure/fluff/walldeco/sign/merchantsign{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/physician)
+"aL" = (
+/obj/structure/flora/roguegrass/herb/calendula,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"aM" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "Apothecary | Lower Ward"
+	},
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"aN" = (
+/obj/effect/decal/cleanable/debris/stony,
+/turf/open/floor/rogue/dirt/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"aO" = (
+/obj/machinery/light/rogue/lanternpost,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"aP" = (
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"aQ" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"aR" = (
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"aS" = (
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"aT" = (
+/obj/structure/table/wood/poor,
+/obj/item/paper,
+/obj/item/book/rogue/law{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/paper/scroll{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"aU" = (
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"aV" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/rope{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"aW" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/engineerworkshop)
+"aX" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/engineerworkshop)
+"aY" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town/engineerworkshop)
+"aZ" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/engineerworkshop)
+"ba" = (
+/obj/structure/chair/smallbench,
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"bb" = (
+/obj/structure/table/wood/poor,
+/obj/item/rotation_contraption/large_cog,
+/obj/item/rogueweapon/hammer/copper{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town/engineerworkshop)
+"bc" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/rotation_contraption/shaft{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bd" = (
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town/engineerworkshop)
+"be" = (
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bf" = (
+/obj/item/rotation_contraption/waterwheel,
+/obj/item/rope/chain{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bg" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "Salt Customs"
+	},
+/turf/open/floor/rogue/grass/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"bh" = (
+/obj/structure/bars/pipe,
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bi" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/engineerworkshop)
+"bj" = (
+/obj/effect/decal/cleanable/debris/stony,
+/turf/open/floor/rogue/cobble/mossy,
+/area/rogue/outdoors/town/rockhill)
+"bk" = (
+/obj/structure/bars/pipe,
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town/engineerworkshop)
+"bl" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bm" = (
+/obj/item/rotation_contraption/large_cog,
+/obj/item/rotation_contraption/shaft{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/rogueweapon/hammer/copper{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bn" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/shop)
+"bo" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/shop)
+"bp" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/shop)
+"bq" = (
+/obj/structure/fluff/walldeco/sign/merchantsign{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/shop)
+"br" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town/shop)
+"bs" = (
+/obj/machinery/light/rogue/lanternpost,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bt" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "Floodgate Pumpworks"
+	},
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"bu" = (
+/obj/structure/closet/crate/chest/crate,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bv" = (
+/obj/effect/decal/cleanable/debris/stony,
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bw" = (
+/obj/item/reagent_containers/glass/bucket,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/concrete,
+/area/rogue/indoors/town/engineerworkshop)
+"bx" = (
+/obj/structure/bed/rogue/inn/hay,
+/obj/structure/fluff/pillow/brown{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/bedsheet/rogue/fabric{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town)
+"by" = (
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town)
+"bz" = (
+/obj/structure/closet/crate/drawer/drawer1,
+/obj/item/reagent_containers/glass/cup/claycup{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/machinery/light/rogue/candle/floorcandle{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town)
+"bA" = (
+/obj/machinery/light/rogue/oven/east,
+/obj/machinery/light/rogue/hearth{
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bB" = (
+/obj/effect/decal/cleanable/food/flour,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bC" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/food/snacks/rogue/bread,
+/obj/item/kitchen/rollingpin{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/cooking/platter/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bD" = (
+/obj/structure/table/wood/poor{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/cooking/pan/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bE" = (
+/obj/structure/table/wood/poor{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/rollingpin{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/obj/item/cooking/platter/decrepit{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bF" = (
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bG" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/shop)
+"bH" = (
+/obj/structure/roguewindow/openclose{
+	dir = 8
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"bI" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town)
+"bJ" = (
+/obj/structure/roguewindow/openclose{
+	dir = 8
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/shop)
+"bK" = (
+/obj/structure/rack/rogue/shelf,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bL" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/food/snacks/fish/oyster,
+/obj/item/cooking/platter/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bM" = (
+/obj/structure/chair/smallbench,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bN" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/food/snacks/rogue/bread,
+/obj/item/natural/cloth{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/cooking/platter/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bO" = (
+/obj/structure/closet/crate/chest/old_crate,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bP" = (
+/obj/structure/chair/stool/rogue,
+/turf/open/floor/rogue/tile/brownbrick,
+/area/rogue/indoors/town)
+"bQ" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/grown/log/tree/small{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bR" = (
+/obj/structure/table/wood/poor,
+/obj/effect/decal/cleanable/food/flour,
+/obj/item/reagent_containers/food/snacks/rogue/bread,
+/obj/item/book/rogue/cooking{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/spoon/iron{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town/shop)
+"bS" = (
+/obj/structure/flora/roguegrass/herb/rosa,
+/turf/open/floor/rogue/cobble/mossy,
+/area/rogue/outdoors/town/rockhill)
+"bT" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/glass/bottle/rogue,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"bU" = (
+/obj/machinery/light/rogue/lanternpost,
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town)
+"bV" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "High water mark | 12 Rainfall"
+	},
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"bW" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/glass/bottle/rogue,
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/spoon/iron{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town)
+"bX" = (
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town)
+"bY" = (
+/obj/structure/closet/crate/drawer/drawer1,
+/obj/item/cooking/platter/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/machinery/light/rogue/candle/floorcandle{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town)
+"bZ" = (
+/obj/structure/handcart,
+/turf/open/floor/rogue/dirt/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"ca" = (
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town)
+"cb" = (
+/obj/item/reagent_containers/glass/bucket,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town)
+"cc" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"cd" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "Silt Market"
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"ce" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/rogue/tile/checker,
+/area/rogue/indoors/town)
+"cf" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town)
+"cg" = (
+/obj/structure/flora/roguegrass/herb/rosa,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"ch" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/tavern)
+"ci" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/tavern)
+"cj" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town/tavern)
+"ck" = (
+/obj/structure/fluff/walldeco/innsign{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/tavern)
+"cl" = (
+/obj/structure/table/wood/poor,
+/obj/item/net,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/fishingcage{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cm" = (
+/obj/structure/chair/stool/rogue,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cn" = (
+/obj/structure/well/fountain,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"co" = (
+/obj/effect/decal/cleanable/dirt/cobweb,
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town)
+"cp" = (
+/obj/structure/roguewindow/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/directional/red{
+	dir = 8
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"cq" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/glass/bottle/rogue,
+/obj/item/cooking/platter/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/spoon/iron{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"cr" = (
+/obj/item/grown/log/tree/small,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"cs" = (
+/obj/structure/roguewindow/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/directional/red{
+	dir = 8
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"ct" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/glass/bottle/rogue/beer,
+/obj/item/reagent_containers/glass/cup/bronzemug{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/cooking/platter/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cu" = (
+/obj/effect/decal/carpet/kover_darkred,
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cv" = (
+/obj/machinery/light/rogue/candle/floorcandle,
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cw" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/tavern)
+"cx" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/cobble/mossy,
+/area/rogue/outdoors/town/rockhill)
+"cy" = (
+/obj/effect/decal/cleanable/debris/stony,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cz" = (
+/obj/effect/decal/cleanable/debris/glassy,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cA" = (
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"cB" = (
+/obj/structure/bed/rogue/inn/hay,
+/obj/structure/fluff/pillow/brown{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/bedsheet/rogue/fabric{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"cC" = (
+/obj/item/reagent_containers/glass/bucket{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"cD" = (
+/obj/structure/chair/stool/rogue,
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cE" = (
+/obj/machinery/light/rogue/hearth{
+	pixel_y = 7
+	},
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = 4;
+	pixel_y = 8
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cF" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/obj/structure/curtain/directional/red{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"cG" = (
+/obj/structure/roguemachine/noticeboard,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cH" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/water/swamp/deep,
+/area/rogue/outdoors/bograt/sunken)
+"cI" = (
+/turf/open/water/swamp,
+/area/rogue/indoors/town)
+"cJ" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"cK" = (
+/obj/structure/flora/roguegrass/water/reeds,
+/turf/open/water/swamp/deep,
+/area/rogue/outdoors/bograt/sunken)
+"cL" = (
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cM" = (
+/obj/structure/table/wood/poor,
+/obj/item/reagent_containers/glass/bottle/rogue/beer,
+/obj/item/reagent_containers/glass/cup/bronzemug{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/kitchen/spoon/iron{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town/tavern)
+"cN" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"cO" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town)
+"cP" = (
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"cQ" = (
+/obj/structure/fluff/walldeco/bigpainting/lake{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/tavern)
+"cR" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/reagent_containers/glass/cup/claycup{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town)
+"cS" = (
+/obj/structure/bed/rogue/inn/hay,
+/obj/structure/fluff/pillow/brown{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/bedsheet/rogue/fabric{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"cT" = (
+/obj/item/reagent_containers/glass/bucket,
+/obj/effect/decal/carpet/kover_darkred,
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"cU" = (
+/obj/effect/decal/carpet/kover_darkred,
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"cV" = (
+/obj/structure/table/wood/poor{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/cup/claycup{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"cW" = (
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"cX" = (
+/obj/effect/decal/carpet/square/black,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"cY" = (
+/obj/structure/closet/crate/chest/crate,
+/turf/open/floor/rogue/dirt/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"cZ" = (
+/obj/structure/bookcase,
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"da" = (
+/obj/structure/table/wood/poor,
+/obj/item/paper,
+/obj/item/book/rogue/law{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/machinery/light/rogue/candle/floorcandle{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"db" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/natural/cloth{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"dc" = (
+/obj/structure/closet/crate/drawer/drawer1,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/herringbone,
+/area/rogue/indoors/town)
+"dd" = (
+/obj/structure/bed/rogue/inn/hay,
+/obj/structure/fluff/pillow/brown{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/bedsheet/rogue/fabric{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"de" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"df" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/tavern)
+"dg" = (
+/obj/effect/decal/carpet/kover_darkred,
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"dh" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/obj/structure/curtain/directional/blue{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"di" = (
+/obj/structure/flora/roguegrass/water/reeds,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"dj" = (
+/obj/effect/decal/cleanable/debris/stony,
+/turf/open/floor/rogue/grass/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"dk" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/water/swamp,
+/area/rogue/outdoors/bograt/sunken)
+"dl" = (
+/obj/structure/closet/crate/chest/old_crate,
+/turf/open/floor/rogue/dirt/nospawn,
+/area/rogue/outdoors/town/rockhill)
+"dm" = (
+/obj/item/roguebin/water/gross,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"dn" = (
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/warehouse)
+"do" = (
+/obj/structure/mineral_door/wood,
+/turf/open/floor/rogue/ruinedwood,
+/area/rogue/indoors/town/warehouse)
+"dp" = (
+/obj/machinery/light/roguestreet/orange/walllamp{
+	dir = 2
+	},
+/turf/closed/wall/mineral/rogue/stonebrick,
+/area/rogue/indoors/town/warehouse)
+"dq" = (
+/obj/structure/closet/crate/drawer/drawer1,
+/obj/item/paper/scroll{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/bottle/clayfancyvase{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"dr" = (
+/obj/item/natural/cloth{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/rope{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/cobble/mossy,
+/area/rogue/outdoors/town/rockhill)
+"ds" = (
+/obj/structure/chair/smallbench,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"dt" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/natural/cloth{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"du" = (
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dv" = (
+/obj/structure/closet/crate/chest/crate,
+/obj/item/rope/chain{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dw" = (
+/obj/machinery/light/rogue/lanternpost,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"dx" = (
+/turf/closed/wall/mineral/rogue/wooddark,
+/area/rogue/indoors/town)
+"dy" = (
+/obj/structure/closet/crate/chest/crate,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dz" = (
+/obj/structure/roguewindow/openclose{
+	dir = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dA" = (
+/obj/structure/fluff/customsign{
+	icon_state = "signwrote";
+	wrotesign = "Old Quay"
+	},
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/town/rockhill)
+"dB" = (
+/obj/effect/decal/cleanable/dirt/cobweb,
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"dC" = (
+/obj/effect/decal/cleanable/debris/glassy,
+/turf/open/floor/rogue/tile/checkeralt,
+/area/rogue/indoors/town)
+"dD" = (
+/obj/machinery/anvil,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dE" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/closed/wall/mineral/rogue/wooddark,
+/area/rogue/indoors/town)
+"dF" = (
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dG" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/natural/rock/coal,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dH" = (
+/obj/item/natural/rock/coal,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dI" = (
+/obj/item/natural/rock/coal,
+/obj/item/grown/log/tree/small{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/bucket{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dJ" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dK" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/grown/log/tree/small{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/rope{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dL" = (
+/obj/effect/decal/cleanable/debris/stony,
+/obj/item/reagent_containers/glass/bucket/pot/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dM" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dN" = (
+/obj/effect/decal/cleanable/debris/glassy,
+/obj/item/cooking/platter/decrepit{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dO" = (
+/obj/structure/table/wood/poor,
+/obj/item/rotation_contraption/large_cog,
+/obj/item/rogueweapon/hammer/copper{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dP" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/rope/chain{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/rope{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dQ" = (
+/obj/item/natural/rock/coal,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dR" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town)
+"dS" = (
+/obj/structure/rack/rogue/shelf,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dT" = (
+/obj/structure/closet/crate/chest/crate,
+/obj/item/net,
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dU" = (
+/obj/item/fishingrod/decrepit,
+/obj/item/fishingcage{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/rogue/ruinedwood/turned,
+/area/rogue/indoors/town/warehouse)
+"dV" = (
+/obj/effect/decal/cleanable/dirt/cobweb,
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dW" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/tile/brick,
+/area/rogue/indoors/town)
+"dX" = (
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town/warehouse)
+"dY" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/fishingcage{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/closed/wall/mineral/rogue/stone/moss,
+/area/rogue/indoors/town)
+"dZ" = (
+/obj/effect/decal/cleanable/debris/woody,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"ea" = (
+/obj/machinery/light/rogue/lanternpost,
+/turf/open/water/swamp,
+/area/rogue/outdoors/bograt/sunken)
+"eb" = (
+/obj/structure/boatbell/fluff,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"ec" = (
+/obj/item/net,
+/obj/item/rope{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/fishingrod/decrepit{
+	pixel_x = 7;
+	pixel_y = 1
+	},
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"ed" = (
+/obj/item/rope,
+/turf/open/floor/rogue/blocks/paving,
+/area/rogue/outdoors/town/rockhill)
+"ee" = (
+/obj/structure/fluff/statue/pillar,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"ef" = (
+/obj/item/rope,
+/turf/open/water/swamp/deep,
+/area/rogue/outdoors/bograt/sunken)
+"eg" = (
+/obj/item/net,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"eh" = (
+/obj/item/fishingcage,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+"ei" = (
+/obj/item/fishingrod/decrepit,
+/turf/open/floor/rogue/ruinedwood/platform,
+/area/rogue/outdoors/town/rockhill)
+
+(1,1,1) = {"
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+ab
+aa
+ac
+aa
+aa
+aa
+ab
+ab
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+ac
+ac
+aa
+aa
+aa
+ac
+ab
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+ab
+ac
+aa
+aa
+ac
+ab
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+"}
+
+(2,1,1) = {"
+aa
+aa
+aa
+aa
+ab
+ab
+aa
+ac
+aa
+aa
+ab
+ab
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+ab
+ac
+ac
+aa
+ab
+aa
+aa
+ab
+ab
+ab
+ab
+ac
+ab
+ab
+aa
+ab
+aa
+ab
+ab
+ab
+ac
+ac
+ac
+ab
+ab
+ab
+ab
+ab
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+"}
+
+(3,1,1) = {"
+ab
+aa
+aa
+ab
+ab
+aa
+aa
+ac
+ab
+ab
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+aa
+aa
+ab
+aa
+aa
+ab
+ab
+ad
+ab
+ab
+ae
+ab
+ab
+ad
+ae
+ad
+ad
+ac
+ab
+ab
+ae
+aa
+ae
+ae
+ae
+aa
+ad
+aa
+ac
+aa
+ab
+ab
+ab
+aa
+ab
+aa
+aa
+ab
+aa
+ab
+aa
+aa
+aa
+"}
+
+(4,1,1) = {"
+ac
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+ac
+ab
+ab
+aa
+aa
+aa
+ab
+ab
+aa
+aa
+ab
+ab
+ab
+ad
+ac
+ad
+ad
+ae
+ad
+ae
+ae
+ad
+ad
+ad
+ae
+ad
+ad
+ae
+ad
+ad
+ae
+ad
+ad
+ad
+ad
+ae
+ad
+ad
+ac
+ab
+aa
+ac
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(5,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+ab
+ab
+ab
+aa
+ab
+ab
+aa
+ab
+ab
+ab
+ai
+ae
+ad
+ai
+ae
+ad
+ar
+ar
+bH
+ar
+aA
+ae
+ad
+bZ
+ae
+ar
+cp
+ar
+ar
+ar
+ar
+cp
+ar
+ai
+ad
+ai
+aa
+ad
+ae
+aa
+ac
+ab
+ab
+ab
+ab
+aa
+ab
+aa
+aa
+aa
+"}
+
+(6,1,1) = {"
+aa
+aa
+ac
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+ab
+ab
+ab
+ac
+ab
+ad
+ae
+ae
+ae
+ai
+ad
+ad
+ar
+bx
+by
+bP
+ar
+ad
+ae
+ae
+ad
+ar
+cq
+aU
+ar
+cP
+cS
+cP
+aA
+ad
+ae
+ae
+ae
+ae
+ad
+ae
+ab
+ea
+ab
+ab
+aa
+aa
+ac
+aa
+ac
+ab
+"}
+
+(7,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+ab
+ac
+ab
+aa
+aa
+ad
+ae
+ad
+ae
+ai
+ae
+ae
+ar
+by
+bI
+by
+ar
+ae
+ad
+ae
+ai
+ar
+aU
+aU
+ar
+cP
+cT
+cP
+ar
+dl
+ae
+dx
+dx
+bH
+dx
+dx
+aP
+aP
+aP
+ae
+ab
+aa
+aa
+ab
+ac
+aa
+"}
+
+(8,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+ac
+ab
+ab
+ab
+ab
+ad
+ai
+ad
+ae
+ae
+ad
+ae
+aA
+bz
+by
+by
+aC
+ag
+ag
+af
+cc
+cf
+aU
+aU
+cf
+cP
+cU
+cP
+ar
+ag
+ag
+dx
+dD
+cA
+dO
+dx
+aP
+eb
+aP
+ad
+ae
+aa
+ac
+aa
+aa
+aa
+"}
+
+(9,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+aa
+ab
+ab
+ab
+ab
+aa
+ad
+ae
+ad
+ae
+ae
+ae
+ae
+ar
+ar
+ar
+aA
+ar
+ag
+ag
+ag
+ag
+ar
+ba
+cC
+ar
+cP
+cV
+dc
+aA
+ag
+af
+aA
+cA
+cA
+dP
+aA
+aP
+aP
+aP
+ae
+ad
+ab
+aa
+aa
+aa
+aa
+"}
+
+(10,1,1) = {"
+ab
+aa
+aa
+ab
+ac
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+ac
+ab
+ab
+ab
+ad
+ad
+ae
+ae
+ad
+ae
+ad
+bn
+bn
+bJ
+bp
+bp
+ag
+ag
+ag
+ag
+aA
+ar
+ar
+ar
+cf
+ar
+ar
+ar
+ag
+ag
+dx
+dx
+cf
+dx
+dx
+aP
+ec
+aP
+ae
+ai
+aa
+aa
+ab
+ab
+aa
+"}
+
+(11,1,1) = {"
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+ad
+ac
+ab
+ab
+ab
+ab
+ae
+ad
+ae
+ad
+ae
+aN
+bo
+bA
+bF
+bQ
+bp
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+af
+af
+af
+ag
+bj
+ag
+ag
+af
+af
+ag
+aP
+aP
+aP
+ad
+ae
+aa
+aa
+ab
+ab
+aa
+"}
+
+(12,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+ab
+ab
+ab
+aa
+ac
+aa
+ad
+ac
+ab
+ab
+ab
+ab
+ae
+ad
+af
+ag
+ag
+af
+bp
+bB
+bB
+bF
+bp
+ag
+ag
+af
+bj
+cg
+af
+ag
+af
+af
+ag
+ag
+ag
+ag
+aO
+ag
+ag
+af
+af
+ag
+aP
+aP
+aP
+ad
+ad
+aa
+ac
+aa
+ac
+ab
+"}
+
+(13,1,1) = {"
+aa
+aa
+aa
+aa
+ac
+ab
+aa
+ac
+aa
+aa
+aa
+ab
+aa
+ab
+ai
+aa
+ab
+aa
+ab
+ab
+ae
+ad
+af
+ag
+af
+ag
+bp
+bC
+bF
+bF
+bp
+ag
+ag
+ag
+ag
+ag
+cr
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+bS
+ag
+af
+af
+ag
+aP
+aP
+aP
+ae
+ae
+aa
+aa
+aa
+aa
+aa
+"}
+
+(14,1,1) = {"
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ae
+ab
+ab
+aa
+aa
+ab
+ad
+ai
+ag
+ag
+ag
+af
+bp
+bB
+bF
+bF
+br
+af
+af
+ag
+ag
+ch
+cs
+ch
+ch
+ch
+ch
+ch
+ch
+af
+dm
+ag
+dx
+dx
+dx
+dx
+aP
+aP
+aP
+aS
+aS
+aS
+aS
+ab
+aa
+ab
+"}
+
+(15,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ac
+aa
+ac
+aa
+ac
+ab
+ac
+ae
+ab
+ac
+ab
+aa
+ab
+ae
+ae
+af
+ag
+ag
+ag
+bq
+bD
+bF
+bF
+bp
+ag
+ag
+ag
+ag
+ci
+ct
+cD
+cL
+ch
+cW
+dd
+ch
+ag
+dr
+ag
+dE
+dG
+dQ
+dx
+aP
+aP
+aP
+aS
+aS
+eh
+aS
+aa
+aa
+aa
+"}
+
+(16,1,1) = {"
+aa
+aa
+ab
+ab
+ab
+ab
+aa
+ab
+ab
+aa
+aa
+aa
+ac
+aa
+ad
+ab
+aa
+ab
+aa
+ab
+ae
+ae
+ag
+af
+ag
+af
+br
+bE
+bB
+bF
+bp
+ag
+ag
+ag
+ag
+cj
+cu
+cu
+cL
+cj
+cX
+cW
+cj
+ag
+ag
+ag
+cf
+dH
+cA
+cf
+aP
+aP
+aP
+aS
+aS
+aS
+aS
+aa
+aa
+ac
+"}
+
+(17,1,1) = {"
+aa
+aa
+ab
+aa
+ad
+ab
+ae
+aa
+ab
+ab
+ad
+ae
+ae
+ad
+ae
+ab
+ac
+ab
+ac
+ab
+ae
+ae
+ag
+ag
+ag
+ag
+bn
+bF
+bK
+bR
+bn
+ag
+ag
+ag
+ag
+ck
+cv
+cE
+cM
+cQ
+cW
+de
+cw
+ag
+ds
+ag
+dx
+dI
+dR
+dx
+aP
+aP
+aP
+aS
+aS
+aS
+aS
+ab
+aa
+aa
+"}
+
+(18,1,1) = {"
+aa
+ab
+ab
+ab
+ae
+ad
+ae
+ae
+ad
+ad
+ad
+ae
+ad
+ad
+ae
+ab
+ab
+ab
+ab
+ab
+ad
+ae
+af
+ag
+ag
+ag
+bp
+bG
+bp
+bp
+bp
+ag
+ag
+ag
+ag
+ch
+cw
+cF
+cw
+ch
+ch
+df
+ch
+dm
+ag
+ag
+dx
+dx
+dx
+dx
+aP
+aP
+ed
+aS
+eg
+ee
+aS
+ab
+ab
+aa
+"}
+
+(19,1,1) = {"
+ab
+ab
+aa
+aa
+ad
+ad
+ae
+ae
+ae
+ae
+ad
+ae
+ae
+ad
+ad
+aa
+aa
+ab
+ac
+aa
+ad
+ad
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+af
+ag
+af
+ag
+af
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ad
+aP
+aP
+aP
+ai
+ad
+ae
+aa
+ac
+aa
+aa
+"}
+
+(20,1,1) = {"
+ad
+ab
+ad
+ae
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ad
+ae
+ad
+aa
+ac
+ab
+ab
+ab
+ad
+ae
+af
+ag
+ag
+ag
+ag
+af
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ae
+ae
+ad
+ab
+aa
+aa
+aa
+"}
+
+(21,1,1) = {"
+ae
+ae
+ae
+ae
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ae
+ae
+ae
+ab
+ab
+ab
+aa
+ab
+ad
+ad
+ag
+af
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+af
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ad
+ab
+aa
+ab
+aa
+aa
+aa
+"}
+
+(22,1,1) = {"
+ad
+ae
+aj
+am
+ak
+aB
+ak
+ak
+aL
+af
+ag
+af
+ag
+ad
+ad
+ad
+ab
+ab
+ab
+ab
+ab
+ad
+ag
+ag
+ag
+ag
+ag
+af
+af
+bS
+ag
+ag
+ag
+ag
+ag
+cg
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ae
+aa
+aa
+ab
+aa
+ab
+ac
+"}
+
+(23,1,1) = {"
+ad
+ae
+ak
+an
+at
+ak
+aF
+aK
+aL
+ag
+ag
+af
+ag
+ad
+ad
+ad
+ab
+ab
+ac
+ab
+aa
+ad
+ag
+af
+ag
+aO
+ad
+ad
+ae
+ad
+ad
+ag
+af
+ag
+ag
+ae
+ae
+ad
+ae
+bZ
+ad
+ad
+ad
+dn
+dn
+dn
+dn
+dn
+dn
+dn
+aP
+aP
+aP
+ad
+aa
+aa
+ab
+ab
+aa
+aa
+"}
+
+(24,1,1) = {"
+ae
+ae
+al
+ao
+ap
+ak
+aG
+ak
+ag
+ag
+ag
+ag
+ag
+ae
+ad
+ae
+aa
+aa
+aa
+ab
+ab
+ae
+ag
+ag
+ag
+ag
+aP
+aP
+aP
+aP
+aP
+ag
+ag
+ag
+aP
+aP
+aP
+aP
+cN
+ae
+cY
+ad
+ad
+dn
+dt
+dy
+dn
+du
+dS
+dn
+aP
+aP
+aP
+ae
+ab
+aa
+aa
+ab
+aa
+aa
+"}
+
+(25,1,1) = {"
+ad
+ad
+ak
+ap
+ap
+aB
+aH
+aB
+ag
+ag
+ag
+ag
+ag
+ae
+ad
+ai
+ab
+aa
+aa
+ab
+ab
+ad
+ag
+af
+ag
+ag
+aP
+aP
+aP
+aP
+aP
+ag
+ag
+ag
+aP
+cl
+aP
+aP
+aP
+ad
+ae
+ae
+ae
+do
+du
+du
+dn
+du
+du
+do
+aP
+aP
+aP
+ae
+aa
+ab
+aa
+ab
+aa
+aa
+"}
+
+(26,1,1) = {"
+ae
+ae
+aj
+aq
+au
+ak
+aI
+ak
+af
+af
+ag
+ag
+ag
+ad
+ae
+ad
+ab
+ac
+aa
+ab
+ab
+ai
+ag
+ag
+ag
+ag
+aP
+aP
+bL
+aP
+aP
+ag
+ag
+ag
+aP
+cm
+aP
+aP
+aP
+ae
+ae
+ae
+ad
+dp
+du
+du
+do
+dJ
+dT
+dX
+aP
+cN
+aP
+ad
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(27,1,1) = {"
+ad
+ah
+ak
+ak
+av
+ak
+ak
+ak
+aM
+ag
+ag
+ag
+ag
+ae
+ah
+ae
+ab
+ab
+aa
+ac
+ac
+ad
+ag
+ag
+ag
+ag
+aP
+aP
+bM
+aP
+aP
+af
+ag
+af
+aP
+aP
+aP
+bs
+aP
+ae
+ad
+ad
+ae
+dn
+dv
+du
+dn
+dK
+dU
+dn
+aP
+aP
+aP
+ae
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(28,1,1) = {"
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+af
+aP
+aQ
+aQ
+aQ
+aQ
+aP
+aP
+ag
+ag
+ag
+af
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+af
+dn
+dn
+dz
+dn
+dn
+dn
+dn
+aP
+aP
+aP
+ae
+ae
+aa
+ab
+aa
+aa
+aa
+"}
+
+(29,1,1) = {"
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+af
+aP
+aP
+aP
+aP
+aP
+aP
+aP
+af
+ag
+ag
+ag
+af
+ag
+ag
+af
+ag
+ag
+ag
+ag
+af
+ag
+ag
+cx
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ae
+ad
+ab
+aa
+aa
+ab
+ab
+"}
+
+(30,1,1) = {"
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+aP
+aP
+aP
+aP
+aP
+aP
+aP
+ag
+ag
+af
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ai
+ad
+ab
+ac
+aa
+ab
+aa
+"}
+
+(31,1,1) = {"
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+aP
+aP
+aP
+aP
+aP
+aP
+aP
+ag
+ag
+af
+ag
+ag
+ag
+bj
+ag
+ag
+af
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ae
+ad
+aa
+aa
+ab
+ab
+ab
+"}
+
+(32,1,1) = {"
+af
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+ag
+ag
+aP
+aR
+aR
+aR
+aR
+aP
+aP
+ag
+ag
+ag
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ad
+ad
+ab
+aa
+aa
+aa
+aa
+"}
+
+(33,1,1) = {"
+ad
+ae
+ad
+ar
+ar
+aC
+ar
+ar
+af
+aO
+af
+ae
+ae
+ad
+ab
+ab
+ab
+aa
+ab
+ah
+ae
+bg
+bj
+ag
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+af
+ag
+af
+af
+ag
+ag
+dA
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ae
+ad
+aa
+aa
+aa
+aa
+aa
+"}
+
+(34,1,1) = {"
+ae
+ai
+ad
+ar
+aw
+ax
+ax
+ar
+ag
+ag
+ag
+ad
+ae
+ad
+ab
+ab
+ab
+ab
+ar
+ar
+aC
+ar
+af
+ag
+ag
+ag
+aP
+aP
+aP
+aP
+aP
+af
+ag
+ag
+cd
+aP
+aP
+aP
+aP
+ar
+ar
+aA
+aC
+ar
+ar
+af
+ag
+ah
+ad
+ad
+aP
+aP
+aP
+aS
+aS
+aS
+ee
+aS
+aa
+ac
+"}
+
+(35,1,1) = {"
+ae
+ae
+ae
+ar
+ax
+aD
+ax
+aC
+ag
+af
+ag
+ad
+ae
+ai
+ac
+ac
+ab
+ab
+ar
+aT
+aU
+ar
+ag
+ag
+ag
+ag
+aP
+aP
+bN
+aP
+aP
+ag
+ag
+af
+aP
+aP
+cy
+aP
+aP
+ar
+cZ
+aU
+aU
+aU
+ar
+ad
+ad
+ae
+ae
+ad
+aP
+aP
+aP
+aS
+aS
+aS
+aS
+aS
+ab
+ab
+"}
+
+(36,1,1) = {"
+ad
+ae
+ae
+ar
+ay
+ax
+ax
+aA
+af
+ag
+ag
+ae
+ad
+ae
+ab
+ab
+ab
+ac
+ar
+aU
+aU
+aC
+ag
+af
+ag
+ag
+aP
+aP
+bO
+aP
+aP
+ag
+ag
+ag
+aP
+cn
+aP
+aP
+aP
+aA
+da
+aU
+aU
+aU
+ar
+ae
+ae
+ae
+ae
+ae
+aP
+aP
+aP
+aS
+aS
+aS
+ei
+aS
+aa
+aa
+"}
+
+(37,1,1) = {"
+ad
+ad
+ad
+ar
+ax
+ax
+ax
+ar
+ag
+ag
+ag
+ae
+ae
+ad
+ac
+ac
+ac
+aa
+as
+aV
+ba
+ar
+ag
+ag
+ag
+af
+aP
+aP
+aP
+bT
+aP
+ag
+ag
+ag
+aP
+bM
+aP
+cG
+aP
+aC
+aU
+dg
+aU
+aU
+ar
+ad
+ae
+ae
+ae
+ae
+aP
+aP
+aP
+ae
+ae
+ai
+aa
+aa
+aa
+aa
+"}
+
+(38,1,1) = {"
+ad
+ad
+ad
+as
+az
+ax
+aJ
+ar
+ag
+ag
+ag
+ae
+ae
+ae
+ab
+ab
+aa
+ab
+ar
+ar
+ar
+ar
+ag
+ag
+ag
+ag
+bs
+aP
+aP
+aP
+aP
+af
+ag
+ag
+aP
+aP
+cz
+aP
+aP
+ar
+aU
+dg
+aU
+aU
+ar
+ae
+ae
+ai
+ai
+ad
+aP
+aP
+aP
+ad
+ad
+ad
+aa
+ab
+ab
+aa
+"}
+
+(39,1,1) = {"
+ae
+ai
+ae
+ar
+aA
+aE
+ar
+ar
+ag
+af
+ag
+ad
+ae
+ai
+ab
+ac
+aa
+af
+af
+ag
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ad
+ad
+ae
+ad
+ae
+ad
+ad
+ae
+as
+db
+aU
+aU
+dq
+aA
+ae
+ad
+ae
+ad
+ad
+aP
+aP
+aP
+ae
+ad
+ai
+ac
+ab
+ab
+ab
+"}
+
+(40,1,1) = {"
+ad
+ad
+ad
+ad
+ae
+ad
+ae
+ae
+ag
+ag
+ag
+ae
+ae
+ae
+aa
+ab
+ab
+af
+af
+af
+ag
+ag
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ae
+ad
+ad
+ad
+ae
+ae
+ae
+ad
+ar
+ar
+dh
+ar
+ar
+aA
+ae
+ae
+ae
+ae
+ai
+aP
+aP
+aP
+ad
+ad
+ad
+ac
+ab
+aa
+ac
+"}
+
+(41,1,1) = {"
+ab
+ab
+ae
+ac
+ad
+ad
+ae
+ae
+ae
+ad
+ai
+ae
+ad
+ae
+aa
+ab
+ab
+af
+af
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ag
+ae
+ai
+ad
+ad
+ae
+ae
+ad
+ae
+ad
+ad
+ae
+dj
+ae
+ad
+ad
+ae
+ae
+ad
+ad
+aP
+bs
+aP
+ad
+ab
+ae
+ab
+aa
+aa
+aa
+"}
+
+(42,1,1) = {"
+ab
+ab
+ac
+ab
+ad
+ae
+ad
+ae
+ad
+ae
+ad
+ae
+ad
+ai
+ab
+ab
+ab
+af
+af
+af
+ag
+af
+aO
+ag
+ag
+ag
+bt
+ag
+aS
+aS
+aS
+aS
+ad
+ae
+ad
+ae
+ab
+aa
+aa
+ab
+ab
+ab
+ab
+ab
+ab
+aa
+ab
+aN
+ae
+ae
+aS
+aS
+aS
+ae
+ac
+aa
+aa
+ab
+ab
+ab
+"}
+
+(43,1,1) = {"
+ab
+aa
+aa
+aa
+ae
+ad
+ae
+ae
+aN
+ad
+ae
+ae
+ae
+ae
+ab
+aa
+aS
+af
+af
+aW
+aW
+aW
+aW
+aW
+aY
+aW
+aW
+aW
+aS
+aS
+aS
+aS
+ad
+ad
+ad
+ae
+ab
+ab
+ab
+ab
+aa
+ab
+aa
+ab
+ab
+ab
+ab
+ae
+ae
+ad
+aS
+aS
+ee
+ab
+aa
+aa
+ab
+aa
+ab
+ab
+"}
+
+(44,1,1) = {"
+ab
+aa
+aa
+aa
+ad
+ai
+ai
+ae
+ae
+ae
+ae
+ad
+ae
+ae
+ad
+ab
+aS
+aS
+aS
+aX
+bb
+be
+bd
+aW
+be
+be
+bu
+aW
+aS
+aS
+aS
+aS
+ae
+ad
+ae
+ad
+ac
+ab
+aa
+aa
+ab
+aa
+ab
+aa
+ab
+aa
+ac
+ae
+ac
+ab
+aS
+aS
+aS
+ac
+aa
+aa
+ab
+aa
+aa
+aa
+"}
+
+(45,1,1) = {"
+aa
+aa
+aa
+ab
+ab
+ab
+ad
+ae
+ae
+ac
+ae
+ae
+ae
+ae
+ad
+ab
+aS
+aS
+aS
+aW
+bc
+bd
+be
+aW
+be
+be
+bv
+aW
+aS
+aS
+aS
+aS
+ad
+ae
+ae
+ab
+aa
+ab
+ab
+ac
+ab
+ab
+ab
+aa
+aa
+aa
+aa
+aa
+ac
+ab
+aS
+aS
+aS
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(46,1,1) = {"
+ab
+ac
+aa
+aa
+aa
+ac
+aa
+ae
+ac
+ab
+ab
+aa
+aa
+aa
+ad
+ac
+aS
+aS
+aS
+aW
+bd
+be
+bd
+aW
+be
+bl
+be
+aY
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aa
+aa
+aa
+ab
+aa
+ac
+aa
+"}
+
+(47,1,1) = {"
+ab
+aa
+aa
+aa
+ac
+ac
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+aa
+aa
+aa
+aS
+aS
+aS
+aY
+be
+bd
+be
+aY
+bl
+be
+be
+aW
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+"}
+
+(48,1,1) = {"
+aa
+ab
+aa
+aa
+ab
+ab
+aa
+aa
+ab
+ab
+aa
+ab
+aa
+aa
+aa
+aa
+aS
+aS
+aS
+aZ
+bd
+be
+bd
+aW
+be
+be
+be
+aW
+aS
+aS
+aS
+aS
+bV
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+dw
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aS
+aa
+ac
+aa
+aa
+ac
+aa
+aa
+"}
+
+(49,1,1) = {"
+ab
+ab
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+ac
+aa
+ab
+aa
+aa
+ab
+ab
+aS
+aS
+aS
+aW
+bf
+bd
+be
+aZ
+be
+bm
+be
+aW
+aa
+aa
+ab
+ac
+aS
+aS
+ac
+aa
+ab
+cH
+aa
+aa
+aa
+aS
+aS
+aS
+aA
+aA
+dF
+aA
+aA
+dY
+aS
+aP
+aP
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(50,1,1) = {"
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aW
+bd
+bh
+bk
+aW
+bh
+be
+bw
+aW
+aa
+aa
+aa
+aA
+aA
+ca
+aA
+aA
+aA
+aA
+aA
+aA
+aA
+di
+aS
+aS
+aA
+aU
+dF
+dL
+dF
+aA
+aS
+ab
+aa
+ef
+ab
+aa
+aa
+aa
+ab
+aa
+"}
+
+(51,1,1) = {"
+aa
+aa
+ab
+aa
+ab
+ab
+aa
+ab
+aa
+aa
+ac
+ab
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aW
+aX
+bi
+aW
+aW
+aW
+aW
+aW
+aW
+aa
+aa
+aa
+aA
+bW
+bX
+bX
+co
+ca
+cI
+cI
+ca
+aA
+aS
+aS
+aS
+aA
+dB
+dF
+dF
+dF
+aA
+dZ
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(52,1,1) = {"
+ab
+aa
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+aa
+aa
+aa
+ab
+aa
+ab
+aa
+ab
+aa
+ab
+ab
+aa
+ab
+aa
+aa
+ac
+aa
+ab
+ab
+bU
+bX
+bX
+ce
+aA
+ca
+cI
+cO
+ca
+aA
+aS
+aS
+aS
+aA
+aU
+dF
+dF
+dF
+dF
+aS
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+"}
+
+(53,1,1) = {"
+ac
+aa
+ab
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+ab
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+ac
+aA
+bX
+bX
+bX
+aA
+cA
+cA
+cA
+ca
+cf
+aS
+aS
+aS
+aA
+aU
+dF
+dM
+dF
+aA
+aS
+aa
+ab
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+"}
+
+(54,1,1) = {"
+aa
+ab
+aa
+aa
+ab
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+ab
+ab
+aa
+aa
+ab
+ab
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+ab
+aa
+ab
+aA
+bX
+bX
+bX
+cf
+cA
+cA
+cA
+ca
+aA
+aS
+aS
+aS
+aC
+aU
+dF
+dN
+dF
+aA
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+"}
+
+(55,1,1) = {"
+ab
+aa
+ab
+aa
+aa
+aa
+ab
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+aa
+ab
+aa
+aA
+bY
+bX
+bX
+aA
+cA
+cJ
+cA
+ca
+aA
+aa
+dk
+aa
+aA
+dC
+cI
+dF
+dV
+aA
+aa
+aa
+aa
+ab
+aa
+aa
+ac
+aa
+aa
+aa
+"}
+
+(56,1,1) = {"
+aa
+ac
+aa
+ac
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+ab
+ac
+aa
+aa
+ab
+ab
+aa
+aa
+ab
+aA
+bX
+cb
+bX
+aA
+cB
+cA
+cA
+cR
+aA
+ab
+aa
+ab
+aA
+aU
+cI
+cI
+dW
+dF
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+"}
+
+(57,1,1) = {"
+ab
+aa
+ac
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+ab
+aa
+ab
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+ab
+ab
+aa
+aa
+aa
+aa
+aA
+aA
+aE
+aA
+aA
+aA
+aA
+aE
+aA
+aA
+ac
+aa
+aa
+aA
+aA
+aE
+aA
+aA
+aA
+ac
+aa
+aa
+aa
+aa
+ab
+ab
+aa
+ab
+aa
+"}
+
+(58,1,1) = {"
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+ac
+aa
+aa
+ab
+aa
+ac
+ab
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+cK
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+"}
+
+(59,1,1) = {"
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+ab
+aa
+aa
+ac
+ab
+aa
+aa
+aa
+ab
+aa
+aa
+ab
+aa
+aa
+ab
+ac
+aa
+aa
+ab
+aa
+aa
+ac
+aa
+aa
+ab
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+ac
+ab
+"}
+
+(60,1,1) = {"
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+ac
+aa
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+ab
+aa
+aa
+ab
+aa
+aa
+ab
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+aa
+ac
+ab
+aa
+ac
+aa
+aa
+aa
+"}
