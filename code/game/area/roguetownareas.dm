@@ -39,6 +39,10 @@ GLOBAL_LIST_INIT(roguetown_areas_typecache, typecacheof(list(/area/rogue/indoors
 		guy.apply_status_effect(/datum/status_effect/buff/dungeoneerbuff)
 	if((src.holy_area == TRUE) && HAS_TRAIT(guy, TRAIT_VOTARY))//Top Church guys get a buff. Opposite to overt heretics.
 		guy.add_stress(/datum/stressevent/seeblessed)
+	if((istype(src, /area/rogue/outdoors/town) || istype(src, /area/rogue/indoors/town)) && HAS_TRAIT(guy, TRAIT_CITY_EXILE) && !guy.has_status_effect(/datum/status_effect/debuff/exile/city))
+		guy.apply_status_effect(/datum/status_effect/debuff/exile/city)
+	if(istype(src, /area/rogue/outdoors/rtfield/rockhill) && HAS_TRAIT(guy, TRAIT_LOWTOWN_EXILE) && !guy.has_status_effect(/datum/status_effect/debuff/exile/lowtown))
+		guy.apply_status_effect(/datum/status_effect/debuff/exilelowtown)	
 	if((src.holy_area == TRUE) && HAS_TRAIT(guy, TRAIT_HOLYWARRIOR))
 		guy.apply_status_effect(/datum/status_effect/debuff/holy_blessing)
 	if((src.necra_area == TRUE) && !(guy.has_status_effect(/datum/status_effect/debuff/necrandeathdoorwilloss)||(guy.has_status_effect(/datum/status_effect/debuff/deathdoorwilloss)))) //Necra saps at wil

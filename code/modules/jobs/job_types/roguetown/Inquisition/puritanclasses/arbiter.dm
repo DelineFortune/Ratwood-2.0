@@ -53,6 +53,7 @@
 	has_loadout = TRUE
 	H.verbs |= /mob/living/carbon/human/proc/faith_test
 	H.verbs |= /mob/living/carbon/human/proc/torture_victim
+	H.mind?.AddSpell(new /obj/effect/proc_holder/spell/invoked/exile)
 	cloak = /obj/item/clothing/cloak/cape/inquisitor
 	shirt = /obj/item/clothing/suit/roguetown/shirt/undershirt/arbiter
 	belt = /obj/item/storage/belt/rogue/leather/arbiter

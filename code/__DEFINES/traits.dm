@@ -181,6 +181,9 @@
 #define TRAIT_LIGHT_SENSITIVITY "Light Sensitivity"
 #define TRAIT_ANCESTOR_GUARDIAN "Ancestor Guardian"
 #define TRAIT_SCOMGNET_AUTHORIZED "SCOMgnet Authorized" //If the inquisitor deems someone worthy of their communications.
+#define TRAIT_CITY_EXILE "city_exile" //big guys
+#define TRAIT_LOWTOWN_EXILE "lowtown_exile" //barons stuff
+#define TRAIT_EXILE_AUTHORITY_REVOKED "exile_authority_revoked" //no piano
 
 //travel zone traits
 #define TRAIT_BANDITCAMP "banditcamp"

@@ -138,6 +138,7 @@ GLOBAL_LIST_EMPTY(priest_swap_timers)
 	H.verbs |= /mob/living/carbon/human/proc/churchpriestcurse //snowflake priests button. Will not sacrifice them
 	H.verbs |= /mob/living/carbon/human/proc/churcheapostasy //punish the lamb reward the wolf
 	H.verbs |= /mob/living/carbon/human/proc/completesermon
+	H.mind?.AddSpell(new /obj/effect/proc_holder/spell/invoked/exile)
 	H.mind?.AddSpell(new /obj/effect/proc_holder/spell/invoked/convert_heretic_priest)
 
 /datum/job/roguetown/priest/proc/_pick_loyalist_miracles(mob/living/carbon/human/H)

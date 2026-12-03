@@ -78,6 +78,7 @@
 	beltr = /obj/item/storage/belt/rogue/pouch/coins/veryrich
 	if(H.mind)
 		H.mind.AddSpell(new /obj/effect/proc_holder/spell/invoked/appraise/secular)
+		H.mind?.AddSpell(new /obj/effect/proc_holder/spell/invoked/exilelowtown)
 	backr = /obj/item/storage/backpack/rogue/satchel
 	backpack_contents = list(/obj/item/roguekey/baron = 1, /obj/item/rogueweapon/huntingknife/idagger/steel = 1, /obj/item/rogueweapon/scabbard/sheath/royal = 1, /obj/item/storage/keyring/baronretainer = 1)
 
@@ -115,3 +116,5 @@
 	backl = /obj/item/rogueweapon/shield/iron
 	backr = /obj/item/storage/backpack/rogue/satchel
 	backpack_contents = list(/obj/item/roguekey/baron = 1, /obj/item/rogueweapon/huntingknife/idagger/steel = 1, /obj/item/rogueweapon/scabbard/sheath/royal = 1, /obj/item/storage/keyring/baronretainer = 1)
+		if(H.mind)
+		H.mind?.AddSpell(new /obj/effect/proc_holder/spell/invoked/exilelowtown)

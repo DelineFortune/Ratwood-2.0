@@ -1483,3 +1483,26 @@
 	if(eggs.quantity <= 0)
 		eggs.Remove(H)
 		qdel(eggs)
+
+/datum/status_effect/debuff/exile
+	id = "exile"
+	alert_type = /atom/movable/screen/alert/status_effect/debuff/exile
+	effectedstats = list(STATKEY_STR = -3, STATKEY_CON = -3, STATKEY_PER = -3, STATKEY_LCK = -3)
+	duration = -1
+
+/atom/movable/screen/alert/status_effect/debuff/exile
+	name = "Vae Victis"
+	desc = "Woe to the vanquished. You have been condemned to perpetual exile from the city."
+	icon_state = "cityexile"
+
+
+/datum/status_effect/debuff/exilelowtown
+	id = "exilelowtown"
+	alert_type = /atom/movable/screen/alert/status_effect/debuff/exilelowtown
+	effectedstats = list(STATKEY_STR = -3, STATKEY_CON = -3, STATKEY_PER = -3, STATKEY_LCK = -3)
+	duration = -1
+
+/atom/movable/screen/alert/status_effect/debuff/exilelowtown
+	name = "Vae Exsulibus"
+	desc = "Woe to the exiles. The Baron has condemned you to perpetual banishment."
+	icon_state = "bogexile"
