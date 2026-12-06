@@ -145,6 +145,15 @@
 	set category = "IC"
 	toggle_keen_ears()
 
+/mob/living/carbon/human/verb/relationship_board()
+	set name = "Relationship Board"
+	set category = "IC"
+	if(!client)
+		return
+	if(!client.prefs.family_menu)
+		client.prefs.family_menu = new(client.prefs)
+	client.prefs.family_menu.show(src)
+
 /mob/living/carbon/human/ZImpactDamage(turf/T, levels)
 	var/obj/item/bodypart/affecting
 	var/dam = levels * rand(10,50)
@@ -197,6 +206,7 @@
 	QDEL_NULL(sunder_light_obj)
 	QDEL_NULL(devotion)
 	GLOB.human_list -= src
+	SSfamilytree.viable_spouses -= src
 	if(current_fellowship)
 		current_fellowship.remove_member(src, reason = FELLOWSHIP_REASON_DESTROYED)
 		current_fellowship = null
@@ -206,6 +216,16 @@
 			if(F)
 				F.remove_pending_invite(real_name)
 		incoming_fellowship_invites.Cut()
+	var/mob/living/carbon/human/spouse = spouse_mob
+	spouse_mob = null
+	if(istype(spouse) && spouse.spouse_mob == src)
+		spouse.spouse_mob = null
+		if(spouse.spouse_indicator)
+			spouse.client?.images -= spouse.spouse_indicator
+			spouse.spouse_indicator = null
+	if(spouse_indicator)
+		client?.images -= spouse_indicator
+		spouse_indicator = null
 	. = ..()
 	// after the parent chain, or damage overlay updates during it put us straight back in
 	STOP_PROCESSING(SSdamoverlays, src)
