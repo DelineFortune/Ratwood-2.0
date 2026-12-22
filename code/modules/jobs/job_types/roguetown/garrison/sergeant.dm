@@ -37,7 +37,7 @@
 
 //All skills/traits are on the loadouts. All are identical. Welcome to the stupid way we have to make sub-classes...
 /datum/outfit/job/roguetown/sergeant
-	pants = /obj/item/clothing/under/roguetown/chainlegs
+	pants = /obj/item/clothing/under/roguetown/chainlegs/hose/dyeable/ducal
 	neck = /obj/item/clothing/neck/roguetown/chaincoif/chainmantle
 	shoes = /obj/item/clothing/shoes/roguetown/boots/leather/reinforced
 	belt = /obj/item/storage/belt/rogue/leather
@@ -86,6 +86,7 @@
 	var/visages = list(
 		"Standard"	= /obj/item/clothing/head/roguetown/helmet/sallet/visored,
 		"Snouted"	= /obj/item/clothing/head/roguetown/helmet/sallet/visored/snouted,
+		"Volf-Face" = /obj/item/clothing/head/roguetown/helmet/heavy/volfplate,
 	)
 	var/visage_choice = input(H, "Choose your helm's visage.", "TAKE UP HELMS") as anything in visages
 	head = visages[visage_choice]
@@ -107,7 +108,7 @@
 		)
 	H.adjust_blindness(-3)
 	if(H.mind)
-		var/weapons = list("Rhomphaia","Flail & Shield","Halberd","Sabre & Crossbow")	//Bit more unique than footsman, you are a jack-of-all-trades + slightly more 'elite'.
+		var/weapons = list("Rhomphaia","Flail & Shield","Halberd","Poleaxe","Sabre & Crossbow")	//Bit more unique than footsman, you are a jack-of-all-trades + slightly more 'elite'.
 		var/weapon_choice = input(H, "Choose your weapon.", "TAKE UP ARMS") as anything in weapons
 		H.set_blindness(0)
 		switch(weapon_choice)
@@ -120,6 +121,10 @@
 				backl = /obj/item/rogueweapon/shield/tower
 			if("Halberd")			//Halberd - basically exact same as MAA. It's a really valid build. Spear thrust + sword chop + bash.
 				r_hand = /obj/item/rogueweapon/halberd
+				backl = /obj/item/rogueweapon/scabbard/gwstrap
+				beltr = /obj/item/rogueweapon/mace/cudgel
+			if("Poleaxe")
+				r_hand = /obj/item/rogueweapon/greataxe/poleaxe
 				backl = /obj/item/rogueweapon/scabbard/gwstrap
 				beltr = /obj/item/rogueweapon/mace/cudgel
 			if("Sabre & Crossbow")	//Versetile skirmisher class. Considered other swords but sabre felt best without being too strong. (This one gets no cudgel, no space.)

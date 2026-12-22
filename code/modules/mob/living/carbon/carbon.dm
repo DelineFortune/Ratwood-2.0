@@ -9,6 +9,12 @@
 
 	create_reagents(1000)
 	update_body_parts() //to update the carbon's new bodyparts appearance
+	RegisterSignals(src, list(
+		SIGNAL_ADDTRAIT(TRAIT_HUSK),
+		SIGNAL_REMOVETRAIT(TRAIT_HUSK),
+		SIGNAL_ADDTRAIT(TRAIT_ROTMAN),
+		SIGNAL_REMOVETRAIT(TRAIT_ROTMAN),
+	), PROC_REF(on_body_render_trait_changed))
 	GLOB.carbon_list += src
 	if(GLOB.blood_sight_viewers)
 		AddComponent(/datum/component/blood_glow)
@@ -24,6 +30,10 @@
 		SIGNAL_ADDTRAIT(TRAIT_GARGLE_SPEECH),
 		SIGNAL_REMOVETRAIT(TRAIT_GARGLE_SPEECH),
 	), PROC_REF(on_spell_availability_trait_changed))
+
+/mob/living/carbon/proc/on_body_render_trait_changed(datum/source)
+	SIGNAL_HANDLER
+	queue_icon_update(PENDING_UPDATE_BODY_REDRAW)
 
 /mob/living/carbon/proc/on_spell_availability_trait_changed(datum/source, trait)
 	SIGNAL_HANDLER
@@ -342,10 +352,6 @@
 		dat += "<BR><A href='?src=[REF(src)];item=[SLOT_HANDCUFFED]'>Handcuffed</A>"
 	if(legcuffed)
 		dat += "<BR><A href='?src=[REF(src)];item=[SLOT_LEGCUFFED]'>Legcuffed</A>"
-
-	var/datum/status_effect/bugged/effect = has_status_effect(/datum/status_effect/bugged)
-	if(effect && HAS_TRAIT(user, TRAIT_INQUISITION))
-		dat += "<BR><A href='?src=[REF(src)];item=[effect.device]'>BUGGED</A>"
 
 	dat += {"
 	<BR>
@@ -672,6 +678,8 @@
 // made gag requirement = to starving
 /mob/living/carbon/proc/vomit(lost_nutrition = 100, blood = FALSE, stun = TRUE, distance = 1, message = TRUE, toxic = FALSE, harm = FALSE, force = FALSE)
 	if(HAS_TRAIT(src, TRAIT_TOXINLOVER) && !force)
+		return TRUE
+	if(SEND_SIGNAL(src, COMSIG_CARBON_PRE_VOMIT) & COMPONENT_CANCEL_VOMIT)
 		return TRUE
 
 	mob_timers["puke"] = world.time
@@ -1233,8 +1241,8 @@
 		CR.amount = 0
 	if(admin_revive) //reset rot on admin revives
 		for(var/obj/item/bodypart/bodypart as anything in bodyparts)
-			bodypart.rotted = FALSE
-			bodypart.skeletonized = FALSE
+			bodypart.set_rotted(FALSE)
+			bodypart.set_skeletonized(FALSE)
 	if(admin_revive)
 		suiciding = FALSE
 		regenerate_limbs()

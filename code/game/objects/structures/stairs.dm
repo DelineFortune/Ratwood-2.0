@@ -51,24 +51,10 @@
 
 /obj/structure/stairs/proc/user_walk_into_target_loc(atom/movable/AM, dirmove)
 	var/turf/newtarg = get_target_loc(dirmove)
-	if(!newtarg)
-		return FALSE
-	if(iscarbon(AM))
-		var/mob/living/carbon/C = AM
-		var/chance = 0
-		chance -= (C.STALUC-10) * 5
-		if(C.has_status_effect(/datum/status_effect/buff/drunk))
-			chance += 20
-		if(C.has_status_effect(/datum/status_effect/incapacitating/off_balanced))
-			chance += 50
-		chance = clamp(chance, 0, 100)
-		if(prob(chance))
-			C.visible_message("<span class='danger'>You stumble on the stairs!</span>")
-			C.Stun(1 SECONDS)
-			C.Knockdown(1 SECONDS)
-	INVOKE_ASYNC(src, GLOBAL_PROC_REF(movable_travel_z_level), AM, newtarg)
-	return TRUE
-	
+	if(newtarg)
+		INVOKE_ASYNC(src, GLOBAL_PROC_REF(movable_travel_z_level), AM, newtarg)
+		return TRUE
+	return FALSE
 
 /obj/structure/stairs/stone
 	name = "stone stairs"
@@ -107,6 +93,20 @@
 	var/mutable_appearance/M = mutable_appearance(icon, "[icon_state]_primary", -(layer+0.1))
 	M.color = primary
 	add_overlay(M)
+
+/// The fancy stairs' layout in fixed purple and gold, matching the ruined carpet. Not fancy stairs, so the ducal colours never touch them.
+/obj/structure/stairs/ruined
+	name = "ruined stairs"
+	icon_state = "ruined_stairs_c"
+
+/obj/structure/stairs/ruined/c
+	icon_state = "ruined_stairs_c"
+
+/obj/structure/stairs/ruined/r
+	icon_state = "ruined_stairs_r"
+
+/obj/structure/stairs/ruined/l
+	icon_state = "ruined_stairs_l"
 
 /obj/structure/stairs/OnCrafted(dirin)
 	. = ..()
